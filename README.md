@@ -65,6 +65,6 @@ Visualização de correlações estatísticas, distribuições e métricas de pe
 
 <br/>
 
-*© 2026 SOLACE — Clareza emocional e prevenção através de dados* 🪷
+*© 2027 SOLACE — Clareza emocional e prevenção através de dados* 🪷
 
 </div>
