@@ -1,0 +1,1 @@
+ # Executa os 3 modelos e calcula o Score Global

@@ -1,0 +1,1 @@
+# POST /api/analyze (avaliação + simulador "E se...")

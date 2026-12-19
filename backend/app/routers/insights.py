@@ -1,0 +1,1 @@
+# GET /api/insights (métricas dos modelos e estatísticas)

@@ -1,0 +1,2 @@
+# Aqui ficarão todas bibliotecas e versões necessárias para rodar o projeto.
+# pandas, numpy, scikit-learn, xgboost, shap, matplotlib, seaborn, joblib

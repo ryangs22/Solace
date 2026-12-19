@@ -1,0 +1,1 @@
+# Inicialização do FastAPI + CORS + carregamento dos .joblib

@@ -1,0 +1,1 @@
+ # Modelos Pydantic (validação do JSON de entrada/saída)
